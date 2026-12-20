@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCartShopping } from "@fortawesome/free-solid-svg-icons";
 function Navbar() {
     return (
-        <header className="flex justify-between items-center w-full h-[80px] relative">
+        <header className="flex justify-between items-center w-full h-[80px] bg-gray-900">
             <div className="flex items-center gap-1">
                 <img src={logo} alt="logo" className="w-[60px] h-auto" />
                 <h1 className="text-2xl text-white font-bold">HAMON<span className="text-red-600">i</span></h1>

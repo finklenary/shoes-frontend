@@ -1,10 +1,11 @@
 import Hero from "./components/sections/Hero";
+import Homepage from "./page/Homepage";
 
 function App() {
 
   
   return (
-    <Hero />
+    <Homepage />
   );
 }
 

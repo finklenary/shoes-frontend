@@ -3,10 +3,7 @@ import shoesHero from "../../assets/image/shoesRemoveBG.png";
 
 function Hero() {
     return (
-        <section className="relative flex min-h-screen w-full flex-col bg-gray-900 px-6 md:px-12 lg:px-24">
-            <Navbar />
-
-            <div className="grid flex-1 items-center gap-10 py-16 lg:grid-cols-2">
+        <section className="min-h-screen w-full grid grid-cols-2 bg-gray-900 px-6 md:px-12 lg:px-24">
                 {/* left side: text */}
                 <div>
                     <p className="text-sm font-medium uppercase tracking-widest text-purple-400">
@@ -47,7 +44,7 @@ function Hero() {
                         className="ml-0 h-auto w-full max-w-[1600px] lg:scale-140"
                     />
                 </div>
-            </div>
+          
         </section>
     );
 }
